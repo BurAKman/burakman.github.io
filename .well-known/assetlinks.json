@@ -8,4 +8,13 @@
       "37:FC:2E:CD:82:B1:DE:8B:9E:B1:20:13:3E:7D:FA:DC:7C:8B:C8:8F:E0:DD:DF:69:80:3C:DB:8F:01:1E:6A:BA"
     ]
   }
+}, {
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.burakman.radar",
+    "sha256_cert_fingerprints": [
+      "37:FC:2E:CD:82:B1:DE:8B:9E:B1:20:13:3E:7D:FA:DC:7C:8B:C8:8F:E0:DD:DF:69:80:3C:DB:8F:01:1E:6A:BA"
+    ]
+  }
 }]
